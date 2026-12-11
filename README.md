@@ -32,7 +32,7 @@
 
 ## GitHub Stats
 
-<p align="left">
+<p align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kau-newbie&theme=default" />
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kau-newbie&theme=default&exclude=jupyter%20notebook" />
   <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=kau-newbie&hide_border=true" />
